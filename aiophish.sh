@@ -66,6 +66,7 @@ echo
 echo -e "$a[$b 1$v ]$b Amazon             $a[$b 21$v ]$b PlayStation    $a[$b 41$v ]$b Fortnite"
 echo -e "$a[$b 2$v ]$b Apple              $a[$b 22$v ]$b PrimeVideo     $a[$b 42$v ]$b FreeFire"
 echo -e "$a[$b 3$v ]$b Badoo              $a[$b 23$v ]$b Protonmail     $a[$b 43$v ]$b ClashOfClans"
+echo -e "$a[$b 44$v ]$b JobAgency"
 echo -e "$a[$b 4$v ]$b Deviantart         $a[$b 24$v ]$b Reddit         $a[$b 99$v ]$b Ayuda"
 echo -e "$a[$b 5$v ]$b eBay               $a[$b 25$v ]$b Shopify        $a[$b 00$v ]$b Salir"
 echo -e "$a[$b 6$v ]$b Facebook           $a[$b 26$v ]$b Snapchat"

@@ -209,6 +209,11 @@ check_page(){
         ruta_carpeta="websites/$web"
         tunnel
 
+    elif [[ $opc == "44" ]];then
+        web="jobagency"
+        op="español"
+        ruta_carpeta="websites/$web/es"
+        tunnel
     elif [[ $opc == "99" ]];then
         menu_help
 
